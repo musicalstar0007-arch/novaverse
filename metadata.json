@@ -1,0 +1,6 @@
+{
+  "name": "NovaVerse",
+  "description": "Global Social Super App combining nearby and global discovery, real-time chat, live 8-seat voice and video party rooms, a moderated PDF e-library, dual-currency wallet, and a 5-tier admin command center.",
+  "requestFramePermissions": ["microphone", "camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
